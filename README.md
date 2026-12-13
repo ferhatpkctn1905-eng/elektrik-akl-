@@ -1,1 +1,1 @@
-# elektrik-aklı
+# elektrik-akli
