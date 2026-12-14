@@ -1,1 +1,1 @@
-# Proje yalnızca Python standart kütüphanesini kullanır.
+# Proje yalnızca Python standart kütüphanesini kullanır; harici paket gerekmez.
